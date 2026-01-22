@@ -1,11 +1,11 @@
-📊 Global Layoffs Analysis (SQL Project)
-📌 Project Overview
+ Global Layoffs Analysis (SQL Project)
+ Project Overview
 
 This project focuses on performing end-to-end data cleaning and exploratory data analysis (EDA) using SQL on a global layoffs dataset to uncover trends across companies, industries, countries, and time periods.
 
 The objective is to demonstrate real-world SQL problem-solving skills, business understanding, and analytical thinking using raw, messy data.
 
-🗂 Dataset
+ Dataset
 
 Global company layoffs data
 
@@ -25,13 +25,13 @@ Percentage Laid Off
 
 Funding Stage
 
-🛠 Tools & Technologies
+ Tools & Technologies
 
 MySQL
 
 SQL (CTEs, Window Functions, Aggregations)
 
-🧹 Data Cleaning (SQL)
+ Data Cleaning (SQL)
 
 Performed comprehensive data preparation including:
 
@@ -45,7 +45,7 @@ Handled null and missing values
 
 Removed incomplete and irrelevant records
 
-🔍 Exploratory Data Analysis (EDA)
+ Exploratory Data Analysis (EDA)
 
 Key analysis performed:
 
@@ -59,7 +59,7 @@ Funding stage vs layoff impact
 
 Identified peak layoff periods using time-based analysis
 
-📈 Key Insights
+ Key Insights
 
 Technology sector experienced the highest layoffs globally
 
